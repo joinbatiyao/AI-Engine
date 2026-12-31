@@ -1,6 +1,6 @@
 module github.com/batiyao-app/AI-Engine
 
-go 1.24.4
+go 1.25.0
 
 require (
 	github.com/cloudflare/circl v1.6.1
@@ -10,5 +10,5 @@ require (
 
 require (
 	golang.org/x/sys v0.10.0
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
